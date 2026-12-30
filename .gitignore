@@ -1,0 +1,22 @@
+# Audio and generated media (tracked by version/status, not stored here)
+*.mp3
+*.wav
+*.ogg
+*.flac
+audio/
+parts/
+timings/
+
+# Caches and local state
+__pycache__/
+*.pyc
+qc_cache.json
+common_voice_urdu/
+qc_venv/
+venv/
+
+# Secrets — never commit
+*.env
+*token*.json
+*credential*
+*secret*

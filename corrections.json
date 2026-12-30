@@ -1,0 +1,157 @@
+{
+  "seeded": "2026-12-29",
+  "status_values": [
+    "reported-pending-test",
+    "proposed-pending-test",
+    "confirmed-error-pending-test",
+    "confirmed-pending-application",
+    "approved-applied",
+    "regenerated",
+    "verified"
+  ],
+  "corrections": [
+    {
+      "id": "C-001",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "اللہ تعالیٰ",
+      "ayah": "throughout, e.g. 1:1",
+      "issue": "Voice read 'Allah Ta-ali' instead of 'Allah Ta'ala'.",
+      "proposed_fix": "TTS-input spelling تعالا (display text unchanged). Ali approved variant 3 of a 4-way test.",
+      "occurrences": 1156,
+      "status": "approved-applied"
+    },
+    {
+      "id": "C-002",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear) + ASR checker flag",
+      "word": "الم",
+      "ayah": "2:1, 3:1 and other muqatta'at openings",
+      "issue": "Voice read the letters as one word (ASR heard علمہ) instead of three separate letter-name words.",
+      "proposed_fix": "TTS-input: الف لام میم (three separate words). Same letter-name treatment for other muqatta'at (حم, الر, طسم, کہیعص, etc.). Display text stays الم.",
+      "occurrences": null,
+      "status": "confirmed-pending-application"
+    },
+    {
+      "id": "C-003",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "اللہ",
+      "ayah": "1:1, 1:2 and throughout",
+      "issue": "Pronunciation of Allah should be read better (Ali).",
+      "proposed_fix": "Test diacritic/spelling variants in full sentences; Ali to approve by ear.",
+      "occurrences": 3135,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-004",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "تجھ ہی سے",
+      "ayah": "1:5",
+      "issue": "Read unclearly ('tujhee se') in 'صرف تجھ ہی سے مدد چاہتے ہیں'.",
+      "proposed_fix": "Test spelling/diacritic variants in the full ayah sentence.",
+      "occurrences": null,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-005",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "وه لوگ",
+      "ayah": "1:7 and throughout",
+      "issue": "وہ written with Arabic ه (وه) instead of Urdu ہ in source text; likely causes misreading.",
+      "proposed_fix": "TTS-input normalization وه → وہ (context-aware, display text unchanged).",
+      "occurrences": 2356,
+      "status": "proposed-pending-test"
+    },
+    {
+      "id": "C-006",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "عمل پیرا نہیں ہوئے",
+      "ayah": "1:7",
+      "issue": "'amal paira nahin hue' pronunciation unclear/wrong (Ali).",
+      "proposed_fix": "Test spelling/diacritic variants in full sentence.",
+      "occurrences": 1,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-007",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear) + ASR checker flag",
+      "word": "نیچے",
+      "ayah": "2:25",
+      "issue": "'jin ke neeche nehren' — source text has missing space: کےنیچے.",
+      "proposed_fix": "TTS-input: کےنیچے → کے نیچے.",
+      "occurrences": null,
+      "status": "proposed-pending-test"
+    },
+    {
+      "id": "C-008",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "ہم",
+      "ayah": "2:25",
+      "issue": "Pronunciation of ہم flagged by Ali.",
+      "proposed_fix": "Test variants in full sentence.",
+      "occurrences": null,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-009",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "صاف ستھری",
+      "ayah": "2:25",
+      "issue": "'saaf suthri' — ستھری pronunciation flagged by Ali.",
+      "proposed_fix": "Test diacritic variants (e.g. سُتھری) in full sentence.",
+      "occurrences": 3,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-010",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "جنتوں",
+      "ayah": "2:25",
+      "issue": "'jannaton' pronunciation flagged; also sudden tone switch immediately after جنتوں at the part boundary (long ayahs generated in parts, voice resets tone).",
+      "proposed_fix": "Test diacritic variants (e.g. جنّتوں); generate complete ayahs in one pass where possible, split only at natural sentence boundaries, measure pitch/volume jumps, regenerate unnatural transitions.",
+      "occurrences": 35,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-011",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear)",
+      "word": "ایمان والے / ایمان والوں",
+      "ayah": "2:25, 2:26",
+      "issue": "ایمان pronunciation flagged by Ali.",
+      "proposed_fix": "Test diacritic variants in full sentences.",
+      "occurrences": 625,
+      "status": "reported-pending-test"
+    },
+    {
+      "id": "C-012",
+      "date": "2026-12-29",
+      "found_by": "Ali (by ear) + ASR checker flag",
+      "word": "کفار",
+      "ayah": "2:26",
+      "issue": "Read 'kiffar'; correct reading is kuffār (کُفّار). Confirmed against text کفار.",
+      "proposed_fix": "TTS-input diacritics کُفّار, tested in full sentence.",
+      "occurrences": 38,
+      "status": "confirmed-error-pending-test"
+    },
+    {
+      "id": "C-013",
+      "date": "2026-12-29",
+      "found_by": "Text audit",
+      "word": "ﻻ (ligature forms, e.g. واﻻ, ﻻئے)",
+      "ayah": "throughout",
+      "issue": "Presentation-form ligature ﻻ in source text may affect pronunciation.",
+      "proposed_fix": "TTS-input normalization ﻻ → لا (display text unchanged).",
+      "occurrences": 1627,
+      "status": "proposed-pending-test"
+    }
+  ]
+}
