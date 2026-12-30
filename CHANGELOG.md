@@ -1,9 +1,22 @@
 # Changelog
 
 ## 2026-12-29
+- Ali decided: **continue generating the other audios, verify with
+  the verification method, review later.** No pause, no
+  regenerate-from-start. Ear-found corrections (اللہ, تجھ ہی, وہ لوگ,
+  عمل پیرا, نیچے, ہم, ستھری, جنتوں + tone switch, ایمان, کفار,
+  الم → الف لام میم) remain pending test/fix.
+- Verification sweep completed over all finished audio: Surah 1 +
+  Al-Baqarah 2:1–286 (293 ayahs, mean match 0.920). Flagged: 2:1 الم
+  only. Watch: 2:276. Phoneme/word assess run on both. Flags are
+  listen-first priorities, not proof of error or correctness.
+- Checker bug found and fixed: `difflib` autojunk deflated match
+  ratios for long ayahs; earlier 2:25/2:26 flags were artifacts of
+  the bug (now 0.909/0.914). See `qc.md`. Ali's ear-found errors in
+  those ayahs remain recorded.
 - Public tracking record created (this repository), seeded with real
   progress, corrections, QC, and licensing data. GitHub publication and
-  a dashboard Space approved by Ali; repository not yet pushed.
+  a dashboard Space approved by Ali; repository published the same day.
 - Surah 2 Al-Baqarah generation completed (286 ayahs, 95.0 min, draft);
   Surah 3 Aal-e-Imran generating (checkpoint 75/200 ayahs at seeding).
 - Ali's ear-found pronunciation errors recorded in `corrections.md`

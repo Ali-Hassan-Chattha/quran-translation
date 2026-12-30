@@ -26,12 +26,31 @@ listening passed automatic checks (see below).
    flag threshold tightened to **<0.60** (6.7% of correct human clips),
    watch tier 0.60–0.75.
 
-## Current flags (calibrated batch: Surah 1 + 2:1–50, mean match 0.895)
-- Flagged: **2:1 الم** (0.571), **2:25** (0.571), **2:26** (0.553)
-- Watch: 2:20 (0.717), 2:30 (0.663), 2:33 (0.682)
+## Current flags (full sweep 2026-12-29: Surah 1 + all of Surah 2)
+Checked 293 ayahs (1:1–7, 2:1–286), mean match **0.920**;
+new range 2:51–286 mean match 0.919.
+- Flagged (<0.60): **2:1 الم** (0.571) only.
+- Watch (0.60–0.75): **2:276** (0.702).
+- Phoneme/word assess run on 2:1 and 2:276: الم not recognized as
+  letter names (expected الف لام میم); in 2:276 several expected
+  words were not recognized in sequence (incl. سود, مٹاتا, صدقہ,
+  بڑھاتا, گنہگار) — listen-first items, not proof of error.
 - Surah 1: no flags — yet Ali heard errors there (اللہ, تجھ ہی سے,
   وہ لوگ, عمل پیرا نہیں ہوئے). Recorded in `corrections.md`.
-- Remaining 2:51–286 not yet checked at seeding.
+
+### Checker bug found and fixed during this sweep (2026-12-29)
+The match ratio used Python `difflib.SequenceMatcher` with its
+default `autojunk=True`, which treats frequent characters as junk in
+strings over 200 characters — long ayahs scored artificially near 0
+(e.g. 2:83 scored 0.05; true ratio 0.94). Fixed to `autojunk=False`
+and the whole sweep recomputed from cached transcripts. Earlier
+flags 2:25 (was 0.571, now 0.909) and 2:26 (was 0.553, now 0.914)
+and watch items 2:20/2:30/2:33 were artifacts of this bug, **not**
+audio findings. Ali's ear-found errors in those ayahs stand as
+recorded in `corrections.md` regardless. The calibration sentences
+were short, so calibration numbers are not materially affected.
+One part file (`a085_p2.wav`) has a header Python's `wave` module
+rejects but ffmpeg reads; the checker now falls back to ffmpeg.
 
 ## Honest limits
 - ASR can output the correct written word even when pronunciation was

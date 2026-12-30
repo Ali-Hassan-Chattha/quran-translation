@@ -50,7 +50,7 @@ All generated audio is **draft and unverified** until native-speaker verificatio
 - {gen_line}
 - Estimate for full set: ~21.8 hours of audio, ~63 hours of generation
 - Nothing from this Urdu generation has been uploaded to YouTube.
-- **Open decision:** {progress['open_decision']}
+- **Decision:** {progress['open_decision']}
 
 | # | Surah | Ayahs done | Status | Duration (s) | Native-speaker verified |
 |---|---|---|---|---|---|

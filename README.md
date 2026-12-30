@@ -47,13 +47,15 @@ Audio files are not stored in this repository (size); this record tracks
 their versions and status. When audio is published, links and checksums
 will be added here.
 
-## Open decision
+## Decision (2026-12-29)
 
-As of 2026-12-29, pronunciation errors found by ear (see
-`corrections.md`) raise a decision: pause generation, fix, and
-regenerate, or continue and fix future surahs. The project owner is
-deciding. This record documents the decision once made; it does not
-prejudge it.
+Pronunciation errors found by ear (see `corrections.md`) raised a
+decision: pause generation, fix, and regenerate, or continue. Ali
+decided on 2026-12-29 to **continue generating the other audios,
+verify with the verification method, and review later** — no pause,
+no regenerate-from-start. Ear-found corrections remain pending
+test/fix, and generated audio remains draft and unverified until
+native-speaker verification.
 
 ## Updating this record
 

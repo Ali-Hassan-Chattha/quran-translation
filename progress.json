@@ -1,13 +1,13 @@
 {
   "project": "Whole-Quran Urdu translation audio (Junagarhi, AI voice)",
   "seeded": "2026-12-29",
-  "state_updated_utc": "2026-12-30 01:25:08",
+  "state_updated_utc": "2026-12-30 02:52:15",
   "surahs_complete_draft": 2,
   "surahs_total": 114,
   "ayahs_total": 6236,
   "estimated_total_audio_hours": 21.8,
   "estimated_generation_hours": 63,
-  "open_decision": "Pause, fix pronunciation, and regenerate vs continue generating and fix future surahs — Ali deciding (2026-12-29).",
+  "open_decision": "Decided by Ali 2026-12-29: continue generating the other audios, verify with the verification method, review later. No pause, no regenerate-from-start; ear-found corrections remain pending test/fix.",
   "surahs": [
     {
       "surah": 1,
@@ -35,7 +35,7 @@
       "surah": 3,
       "name": "Aal-e-Imran",
       "ayahs_total": 200,
-      "ayahs_done": 75,
+      "ayahs_done": 175,
       "status": "generating",
       "audio_version": "urdu-junagarhi v0.1-draft",
       "duration_s": null,

@@ -1,19 +1,19 @@
 # Progress
 
-Updated from generation state file (state updated 2026-12-30 01:25:08 UTC).
+Updated from generation state file (state updated 2026-12-30 02:52:15 UTC).
 All generated audio is **draft and unverified** until native-speaker verification.
 
 - Surahs complete (draft): **2 of 114**
-- Generating: Surah 3 Aal-e-Imran (checkpoint 75/200 ayahs)
+- Generating: Surah 3 Aal-e-Imran (checkpoint 175/200 ayahs)
 - Estimate for full set: ~21.8 hours of audio, ~63 hours of generation
 - Nothing from this Urdu generation has been uploaded to YouTube.
-- **Open decision:** Pause, fix pronunciation, and regenerate vs continue generating and fix future surahs — Ali deciding (2026-12-29).
+- **Decision:** Decided by Ali 2026-12-29: continue generating the other audios, verify with the verification method, review later. No pause, no regenerate-from-start; ear-found corrections remain pending test/fix.
 
 | # | Surah | Ayahs done | Status | Duration (s) | Native-speaker verified |
 |---|---|---|---|---|---|
 | 1 | Al-Fatiha | 7/7 | complete-draft | 50.7 | no |
 | 2 | Al-Baqarah | 286/286 | complete-draft | 5701.1 | no |
-| 3 | Aal-e-Imran | 75/200 | generating | — | no |
+| 3 | Aal-e-Imran | 175/200 | generating | — | no |
 | 4 | An-Nisa | 0/176 | pending | — | no |
 | 5 | Al-Ma'idah | 0/120 | pending | — | no |
 | 6 | Al-An'am | 0/165 | pending | — | no |
